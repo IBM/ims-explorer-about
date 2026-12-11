@@ -3,7 +3,7 @@ INFORMATIONS SUR LA LICENCE
 Les Logiciels spécifiés ci-dessous sont concédés sous licence conformément aux dispositions des Informations sur la Licence suivantes qui s'ajoutent à celles des dispositions de la licence du Logiciel précédemment acceptée par le Client et IBM. Si le Client n'a pas précédemment accepté les dispositions de la licence en vigueur pour le Logiciel, les Conditions Internationales d'Utilisation de Logiciels IBM non garantis (i125-5589-06) s'appliquent.
 
 Nom du Logiciel (Référence du Logiciel) : 
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Les dispositions suivantes s'appliquent à l'utilisation du Logiciel par le Détenteur de la Licence.
 
@@ -19,9 +19,9 @@ Code Tiers Modifiable
 Si, dans le fichier NOTICES, IBM identifie un code tiers comme étant un « Code Tiers Modifiable », IBM autorise le Détenteur de la Licence à 1) modifier le Code Tiers Modifiable et 2) recourir à l'ingénierie inverse sur les modules du Logiciel qui interagissent directement avec le Code Tiers Modifiable, sous réserve que le Détenteur de la Licence ait recours à cette méthode à des fins de débogage des modifications qu'il a apportées à ce code tiers. Les obligations d'IBM en matière de service et de support, le cas échéant, s'appliquent uniquement au Logiciel non modifié.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Conditions Internationales d'Utilisation de Logiciels IBM non garantis
 
@@ -510,4 +510,3 @@ En République tchèque : Le Détenteur de Licence accepte expressément les co
 En Roumanie : Le Détenteur de Licence accepte expressément les clauses standard suivantes qui peuvent être considérées comme des « clauses inhabituelles » conformément aux dispositions de l'article 1203 du Code civil roumain : clauses 2, 4, 5, 8j. Le Détenteur de Licence reconnaît par la présente qu'il a été suffisamment informé de toutes les dispositions du présent Contrat, y compris des clauses mentionnées ci-dessus, qu'il a correctement analysé et compris ces dispositions et qu'il a eu la possibilité de négocier les termes de chaque clause.
 
 i125-5589-06 (10-2021)
-

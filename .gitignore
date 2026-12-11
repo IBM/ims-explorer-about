@@ -6,15 +6,21 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
-[Dd]esktop.ini
+Desktop.ini
+desktop.ini
 
 # Editor & IDE Files
 .vscode/
 .idea/
+.history/
 *.swp
 *.swo
 *~
 *.bak
+
+# Git & Merge Artifacts
+*.orig
+*.rej
 
 # Temporary Files & Logs
 *.log

@@ -3,7 +3,7 @@ LİSANS BİLGİLERİ
 Aşağıda listelenen programlar, daha önce Müşteri ve IBM tarafından kabul edilen Program lisansı koşullarına ek olarak aşağıdaki Lisans Bilgilerinin kayıt ve koşulları kapsamında lisanslanır. Müşteri, Programa ilişkin yürürlükte olan lisans koşullarını daha önce kabul etmemişse, Garanti Verilmeyen Programlar İçin Uluslararası Lisans Sözleşmesi (i125-5589-06) geçerli olur.
 
 Program Adı (Program Numarası):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Aşağıdaki standart koşullar, Lisans Alan Tarafın Programı kullanımı için geçerlidir.
 
@@ -19,9 +19,9 @@ Değiştirilebilir Üçüncü Kişi Kodu
 IBM'in, varsa, NOTICES dosyasında üçüncü kişi kodunu "Değiştirilebilir Üçüncü Kişi Kodu" olarak tanımladığı ölçüde, IBM, Lisans Alan Tarafa 1) Değiştirilebilir Üçüncü Kişi Kodunu değiştirme ve 2) yalnızca Lisans Alan Tarafın anılan üçüncü kişi kodu üzerinde yaptığı değişikliklerinden kaynaklanan hataların ayıklanması amacıyla, Değiştirilebilir Üçüncü Kişi Kodu ile doğrudan arayüzü olan Program modülleri üzerinde tersine mühendislik gerçekleştirme yetkisi verir. Varsa, IBM'in hizmet ve destek yükümlülükleri yalnızca değişiklik yapılmamış Program için geçerlidir.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Garanti Verilmeyen Programlar İçin Uluslararası Lisans Sözleşmesi
 
@@ -510,4 +510,3 @@ Macaristan'da: Lisans Alan Taraf bu Sözleşmeyi imzalayarak, Lisans Alan Taraf�
 Romanya'da: Lisans Alan Taraf, Romanya Medeni Kanunu'nda madde 1203, 2, 4, 5 ve 8j numaralı fıkralarının hükümlerine göre "olağandışı hükümler" olarak addedilecek aşağıdaki standart maddeleri açıkça kabul eder. Lisans Alan Taraf, işbu belgeyle, yukarıda belirtilen maddeler dahil olmak üzere, bu Sözleşmenin tüm hükümleri konusunda yeterli bilgiye sahip olduğunu, söz konusu hükümleri doğru şekilde analiz edip anladığını ve her maddenin koşulları konusunda müzakere yapma fırsatı elde ettiğini teyit eder.
 
 i125-5589-06 (10-2021)
-

@@ -3,7 +3,7 @@ LICENČNÍ INFORMACE
 Níže uvedené Programy jsou licencovány na základě následujících podmínek uvedených v dokumentu Licenční informace, které doplňují licenční podmínky pro Program, s nimiž dříve Zákazník a IBM vyjádřili souhlas Pokud Zákazník dříve nevyjádřil souhlas s účinnými licenčními podmínkami pro Program, uplatní se licence Mezinárodní licenční smlouva pro programy bez záruky (i125-5589-06).
 
 Název Programu (Číslo Programu):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Na používání Programu Držitelem licence se vztahují následující standardní podmínky.
 
@@ -19,9 +19,9 @@ Upravitelný kód třetí strany
 V případném rozsahu, v jakém IBM v souboru OZNÁMENÍ označí kód třetí strany jako „Upravitelný kód třetí strany“, IBM opravňuje Držitele licence, aby 1) upravil Upravitelný kód třetí strany a 2) zpětně analyzoval moduly Programu, které jsou přímo spojeny s Upravitelným kódem třetí strany, ovšem za předpokladu, že k tomu dochází pouze pro účely ladění změn Držitele licence takového kódu třetí strany. Případné povinnosti servisu a podpory IBM se vztahují pouze na nezměněný Program.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Mezinárodní licenční smlouva pro Programy bez záruky
 
@@ -91,7 +91,7 @@ a. Držitel licence, pro všechny Programy na všech webech a pro všechna prost
 
 b. Na základě oznámení zaslaného s rozumným předstihem mohou společnost IBM nebo její nezávislí auditoři ověřit dodržování této Smlouvy Držitelem licence, na všech webech a pro všechna prostředí, v nichž Držitel licence Programy používá (k libovolným účelům). Ověření proběhne způsobem, který bude minimalizovat narušení podnikání Držitele licence, a může být prováděno v prostorách Držitele licence během běžné pracovní doby. Společnost IBM bude mít s nezávislým auditorem uzavřenou písemnou smlouvu o zachování důvěrnosti. Držitel licence se zavazuje, že kromě Dat o nasazení dle popisu výše poskytne společnosti IBM a jejím auditorům na požádání dodatečné přesné informace a Data o nasazení.
 
-c. Držitel licence neprodleně objedná a uhradí poplatky dle aktuálních sazeb společnosti IBM související s: i) jakýmikoliv nasazeními nad rámec oprávnění uvedených v jakékoliv výroční zprávě nebo ověření; ii) příslušnou registrací &amp;amp; a službami podpory (S&amp;S) pro taková nasazení navíc za dobu používání takového nadměrného využití, nebo za dobu dvou let, podle toho, které z těchto období je kratší; a iii) veškerými dodatečnými poplatky a dalšími závazky stanovenými v důsledku takového ověření, včetně například daní, cel a regulačních poplatků.
+c. Držitel licence neprodleně objedná a uhradí poplatky dle aktuálních sazeb společnosti IBM související s: i) jakýmikoliv nasazeními nad rámec oprávnění uvedených v jakékoliv výroční zprávě nebo ověření; ii) příslušnou registrací &amp; a službami podpory (S&S) pro taková nasazení navíc za dobu používání takového nadměrného využití, nebo za dobu dvou let, podle toho, které z těchto období je kratší; a iii) veškerými dodatečnými poplatky a dalšími závazky stanovenými v důsledku takového ověření, včetně například daní, cel a regulačních poplatků.
 
 4. Odpovědnost a ochrana práv duševního vlastnictví
 
@@ -510,4 +510,3 @@ V České republice: Držitel licence výslovně akceptuje podmínky této Smlou
 V Rumunsku: Držitel licence výslovně akceptuje následující standardní ustanovení, která mohou být považována za "neobvyklá ustanovení" v souladu s ustanovením § 1203 rumunského občanského zákoníku: články 2, 4, 5 a 8j. Držitel licence tímto potvrzuje, že byl dostatečně informován o všech ustanoveních této Smlouvy, včetně výše uvedených článků, že je řádně analyzoval a pochopil a měl příležitost o podmínkách jednotlivých článků jednat.
 
 i125-5589-06 (10-2021)
-

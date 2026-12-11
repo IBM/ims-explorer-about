@@ -3,7 +3,7 @@ INFORMACJE LICENCYJNE
 Programy wymienione poniżej są licencjonowane na podstawie przedstawionych poniżej warunków Informacji licencyjnych, które stanowią uzupełnienie warunków licencji na Program uzgodnionych uprzednio między Klientem a IBM. Jeśli Klient nie dysponuje warunkami licencji uzgodnionymi uprzednio z IBM w odniesieniu do Programu, zastosowanie mają warunki licencji Międzynarodowa Umowa Licencyjna na Programy nieobjęte Gwarancją (i125-5589-06).
 
 Nazwa Programu (Numer Programu):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Poniższe standardowe warunki mają zastosowanie do używania Programu przez Licencjobiorcę.
 
@@ -19,9 +19,9 @@ Modyfikowany Kod Osób Trzecich
 Jeśli w pliku NOTICES (UWAGI) IBM określi kod osoby trzeciej jako „Modyfikowalny Kod Osób Trzecich", to IBM upoważnia Licencjobiorcę do 1) modyfikowania Modyfikowalnego Kodu Osób Trzecich oraz 2) odtwarzania kodu źródłowego modułów Programu, które bezpośrednio współpracują z Modyfikowalnym Kodem Osób Trzecich, pod warunkiem że służy to wyłącznie do debugowania modyfikacji wprowadzonych przez Licencjobiorcę w takim kodzie osoby trzeciej. Ewentualne zobowiązania IBM w zakresie serwisu i wsparcia dotyczą wyłącznie niezmodyfikowanego Programu.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Międzynarodowa Umowa Licencyjna na Programy Nieobjęte Gwarancją
 
@@ -510,4 +510,3 @@ Czechy: Licencjobiorca wyraźnie potwierdza, że akceptuje postanowienia niniejs
 Rumunia: Licencjobiorca wyraźnie potwierdza akceptację następujących klauzul standardowych, które mogą zostać uznane za „klauzule nietypowe” zgodnie z postanowieniami art. 1203 rumuńskiego Kodeksu Cywilnego (klauzule 2, 4, 5, 8j). Licencjobiorca niniejszym potwierdza, że został wystarczająco poinformowany o wszelkich warunkach niniejszej Umowy, włączając w to wymienione powyżej klauzule, odpowiednio je przeanalizował i przyjął do wiadomości oraz miał sposobność negocjacji warunków każdej z tych klauzul.
 
 i125-5589-06 (10-2021)
-

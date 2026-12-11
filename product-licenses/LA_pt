@@ -3,7 +3,7 @@ INFORMAÇÕES DA LICENÇA
 Os Programas listados abaixo são licenciados sob os/ao abrigo dos termos e condições da seguinte Informação sobre a Licença a seguir, além dos termos de licença do Programa acordados anteriormente pelo Cliente e pela IBM. Se o Cliente não tiver acordado anteriormente com os termos de licença em vigor para o Programa, o Contrato Internacional de Licença para Programas Sem Garantia (i125-5589-06) será aplicável.
 
 Nome do Programa (Número do Programa):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Os termos padrão a seguir se aplicam o uso do Programa pelo Licenciado.
 
@@ -19,9 +19,9 @@ Código Modificável de Terceiros
 Modificável de Terceiros", a IBM autorizará o Licenciado a 1) modificar o Código Modificável de Terceiros e 2) fazer engenharia reversa dos módulos do Programa que interagem diretamente com o Código Modificável de Terceiros, contanto que seja apenas com o propósito de depurar as modificações do Licenciado para tal código de terceiros. As obrigações de serviço e suporte da IBM, se houver, se aplicarão apenas ao Programa não modificado.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Contrato Internacional de Licença para Programas Sem Garantia
 
@@ -510,4 +510,3 @@ Na República Checa: o Licenciado aceita expressamente os termos deste contrato 
 Na Romênia: o Licenciado aceita expressamente as cláusulas padrão a seguir que podem ser consideradas 'cláusulas incomuns', conforme as disposições do artigo 1203 do Código Civil da Romênia: cláusulas 2, 4, 5, 8j. O Licenciado reconhece por meio deste Contrato que foi suficientemente informado sobre todas as disposições deste Contrato, inclusive sobre as cláusulas supramencionadas, que analisou corretamente e compreendeu tais disposições e que teve a oportunidade de negociar os termos de cada cláusula.
 
 i125-5589-06 (10-2021)
-

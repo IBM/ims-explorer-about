@@ -3,7 +3,7 @@ LIZENZINFORMATION
 Für die Lizenzierung der nachstehend aufgelisteten Programme gelten zusätzlich zu den bereits zwischen dem Kunden und IBM vereinbarten Programmlizenzbedingungen die Bedingungen der folgenden Lizenzinformation. Falls der Kunde den für das Programm geltenden Lizenzbedingungen nicht bereits zugestimmt hat, kommen folgende Bedingungen zur Anwendung Internationale Nutzungsbedingungen für Programme ohne Gewährleistung (i125-5589-06).
 
 Programmname (Programmnummer):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Die folgenden Standardbedingungen gelten für die Programmnutzung durch den Lizenznehmer.
 
@@ -19,9 +19,9 @@ Modifizierbarer Code einer Drittpartei
 Soweit IBM in der NOTICES-Datei den Code einer Drittpartei als "Modifizierbaren Code einer Drittpartei" bezeichnet, ist der Lizenznehmer berechtigt, 1) den Modifizierbaren Code einer Drittpartei zu modifizieren und 2) die Programmmodule, die direkt mit dem Modifizierbaren Code einer Drittpartei verbunden sind, zurückzuentwickeln, vorausgesetzt, dies geschieht ausschließlich, um die Modifikationen des Lizenznehmers an einem solchen Code einer Drittpartei zu debuggen. Die Service- und Unterstützungsverpflichtungen von IBM gelten, sofern vorhanden, nur für das unmodifizierte Programm.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Internationale Nutzungsbedingungen für Programme ohne Gewährleistung
 
@@ -512,4 +512,3 @@ In Tschechien: Der Lizenznehmer erklärt seine ausdrückliche Zustimmung zu den 
 In Rumänien: Der Lizenznehmer erklärt seine ausdrückliche Zustimmung zu den folgenden Standardklauseln, die gemäß den Bestimmungen von Artikel 1203 des rumänischen Zivilrechts als 'ungewöhnliche Klauseln' erachtet werden können: Klauseln 2, 4, 5 und 8j. Der Lizenznehmer bestätigt hiermit, dass er ausreichend über alle Bestimmungen dieser Vereinbarung informiert wurde, einschließlich der oben erwähnten Klauseln, die Bestimmungen genau analysiert und verstanden hat und die Möglichkeit hatte, die Bedingungen jeder Klausel zu verhandeln.
 
 i125-5589-06 (10-2021)
-

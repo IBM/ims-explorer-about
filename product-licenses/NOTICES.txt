@@ -1,6 +1,6 @@
 NOTICES AND INFORMATION
 
-IBM IMS Explorer for VS Code 1.2
+IBM IMS Explorer for VS Code 1.3
 
 The IBM license agreement and any applicable information on the web
 download page for IBM products refers Licensee to this file for details
@@ -40,6 +40,7 @@ EDL-1.0
 EPL-2.0
 ISC
 MIT
+Python-2.0
 
 
 --------------------------------------------------------------------------------
@@ -48,21 +49,8 @@ APACHE-2.0 CODE NOTICES AND INFORMATION
 
 The Program includes some or all of the following that IBM obtained under the Apache License Version 2.0:
 
-error_prone_annotations
-failureaccess
-gson
-guava
-j2objc-annotations
-jackson-annotations
-jackson-bom
-jackson-core
-jackson-databind
-jackson-dataformat-xml
-jakarta.validation-api
-jspecify
-listenablefuture
+hogan
 log4js
-woodstox-core
 
 Apache License
 Version 2.0, January 2004
@@ -244,9 +232,13 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 END OF APACHE-2.0 CODE NOTICES AND INFORMATION
 
 --------------------------------------------------------------------------------
+
 BLUE OAK MODEL NOTICES AND INFORMATION
 
+graceful-fs
+isexe
 minimatch
+nonrecursive-glob-match
 
 # Blue Oak Model License
 
@@ -309,15 +301,57 @@ END OF BLUE OAK MODEL NOTICES AND INFORMATION
 
 --------------------------------------------------------------------------------
 
+BSD-2-CLAUSE CODE NOTICES AND INFORMATION
+
+The Program includes some or all of the following that IBM obtained under the BSD-2-Clause License:
+
+domelementtype | Copyright Felix Böhm
+domhandler | Copyright Felix Böhm
+domutils | Copyright Felix Böhm
+entities | Copyright Felix Böhm
+esprima | Copyright JS Foundation and other contributors, https://js.foundation/
+json-schema-typed | copyright (c) 2019-2026 Remy Rylan https://github.com/RemyRylan
+
+
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, 
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list 
+of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this 
+list of conditions and the following disclaimer in the documentation and/or other 
+materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES 
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT 
+SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT 
+OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) 
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, 
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF 
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+END OF BSD-2-CLAUSE CODE NOTICES AND INFORMATION
+
+--------------------------------------------------------------------------------
+
 BSD-3-CLAUSE CODE NOTICES AND INFORMATION
 
 The Program includes some or all of the following that IBM obtained under the BSD-3-Clause License:
 
 
-stax2-api | Copyright 2008 FasterXML, LLC
-asm | Copyright OW2, Copyright 2000-2011 INRIA
-asm-commons | Copyright OW2, Copyright 2000-2011 INRIA
-asm-tree | Copyright OW2, Copyright 2000-2011 INRIA
+deepmerge-ts | Copyright 2021 Rebecca Stevens
+diff | Copyright 2009-2015 Kevin Decker <kpdecker@gmail.com>
+fast-uri | Copyright 2021 The Fastify team <https://github.com/fastify/fastify#team>, Copyright 2011-2021 Gary Court until https://github.com/garycourt/uri
+highlight.js | Copyright 2006 Ivan Sagalaev
+qs | Copyright 2014 Nathan LaFreniere and other contributors https://github.com/ljharb/qs/graphs/contributors
+source-map-js | Copyright 2009-2011 Mozilla Foundation and contributors
 
 
 All rights reserved.
@@ -352,57 +386,6 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 END OF BSD-3-CLAUSE CODE NOTICES AND INFORMATION
 
-
---------------------------------------------------------------------------------
-
-
-EDL-1.0 CODE NOTICES AND INFORMATION
-
-The Program includes some or all of the following that IBM obtained under the Eclipse Distribution 1.0 License:
-
-
-angus-activation | Copyright 2021-2023 Oracle and/or its affiliates, Copyright 2018 Oracle and/or its affiliates
-istack-commons-runtime | Copyright 1997-2023 Oracle and/or its affiliates
-jakarta.activation-api | Copyright 1997-2023 Oracle and/or its affiliates
-jakarta.xml.bind-api | Copyright 2017-2023 Oracle and/or its affiliates
-jaxb-core | Copyright 2020-2023 Oracle and/or its affiliates, Copyright 2018 Oracle and/or its affiliates
-jaxb-runtime | Copyright 2013-2023 Oracle and/or its affiliates
-txw2 | Copyright 2005-2023 Oracle and/or its affiliates
-
-
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without 
-modification, are permitted provided that the following conditions 
-are met:
-
-1. Redistributions of source code must retain the above copyright 
-notice, this list of conditions and the following disclaimer.
-
-2. Redistributions in binary form must reproduce the above copyright 
-notice, this list of conditions and the following disclaimer in the 
-documentation and/or other materials provided with the distribution.
-
-3. Neither the name of the copyright holder nor the names of its 
-contributors may be used to endorse or promote products derived from 
-this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS 
-"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED 
-TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A 
-PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT 
-HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED 
-TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR 
-PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF 
-LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING 
-NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS 
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
-END OF EDL-1.0 CODE NOTICES AND INFORMATION
-
-
 --------------------------------------------------------------------------------
 
 EPL-2.0 CODE NOTICES AND INFORMATION
@@ -411,14 +394,9 @@ The Program includes some or all of the following that IBM obtained under the Ec
 License (source code available via the indicated URL):
 
 
-jakarta.json.bind-api-3.0.0.jar (https://repo.maven.apache.org/maven2/jakarta/json/bind/jakarta.json.bind-api/3.0.0/)
-jakarta.ws.rs-api-3.1.0.jar (https://repo.maven.apache.org/maven2/jakarta/ws/rs/jakarta.ws.rs-api/3.1.0/)
-org.eclipse.lsp4j-0.24.0.jar (https://repo1.maven.org/maven2/org/eclipse/lsp4j/org.eclipse.lsp4j/0.24.0/)
-org.eclipse.lsp4j.jsonrpc-0.24.0.jar (https://repo1.maven.org/maven2/org/eclipse/lsp4j/org.eclipse.lsp4j.jsonrpc/0.24.0/)
-org.jacoco.report-0.8.11.jar (https://repo1.maven.org/maven2/org/jacoco/org.jacoco.report/0.8.11/)
-org.jacoco.agent-0.8.11.jar (https://repo1.maven.org/maven2/org/jacoco/org.jacoco.agent/0.8.11/)
-org.jacoco.ant-0.8.11.jar (https://repo1.maven.org/maven2/org/jacoco/org.jacoco.ant/0.8.11/)
-org.jacoco.core-0.8.11 (https://repo1.maven.org/maven2/org/jacoco/org.jacoco.core/0.8.11/)
+imperative-8.44.0 (https://github.com/zowe/zowe-cli/archive/refs/tags/v8.44.0.zip)
+secrets-for-zowe-sdk-8.39.1 (https://github.com/zowe/zowe-cli/archive/refs/tags/v8.39.1.tar.gz)
+
 
 
 END OF EPL-2.0 CODE NOTICES AND INFORMATION
@@ -431,10 +409,30 @@ The Program includes some or all of the following that IBM obtained under the
 ISC Licenses:
 
 
+cliui | Copyright 2015 Contributors
 flatted | Copyright 2018-2020 Andrea Giammarchi
-graceful-fs | Copyright 2011-2022 Isaac Z. Schlepper
-semver | Copyright 2011-2023 Isaac Z. Schlueter and Contributors
-
+get-caller-file | Copyright 2018 Stefan Penner
+hosted-git-info | Copyright 2015 Rebecca Turner
+inherits | Copyright Isaac Z
+isexe | Copyright Isaac Z. Schlueter and Contributors
+lru-cache | Copyright 2010-2023 Isaac Z. Schlueter and Contributors
+mute-stream | Copyright Isaac Z. Schlueter and Contributors
+npm-package-arg | Copyright npm, Inc
+once | Copyright Isaac Z. Schlueter and Contributors
+picocolors | Copyright 2021-2024 Oleksii Raspopov
+proc-log | Copyright GitHub, Inc
+read | Copyright Isaac Z. Schlueter and Contributors
+semver | Copyright Isaac Z. Schlueter and Contributors
+setprototypeof | Copyright 2015 Wes Todd
+validate-npm-package-name | Copyright 2015 npm, Inc
+which | Copyright Isaac Z
+which | Copyright Isaac Z. Schlueter and Contributors
+wrappy | Copyright Isaac Z. Schlueter and Contributors
+y18n | Copyright 2015 Contributors
+yaml | Copyright Eemeli Aro <eemeli@gmail.com>
+yaml | Copyright Eemeli Aro <eemeli@gmail.com>
+yargs-parser | Copyright 2016 Contributors
+zod-to-json-schema | Copyright 2020 Stefan Terdell
 
 
 ISC License
@@ -457,30 +455,225 @@ OF THIS SOFTWARE.
 
 END OF ISC CODE NOTICES AND INFORMATION
 
-
 --------------------------------------------------------------------------------
+
 MIT CODE NOTICES AND INFORMATION
 
 The Program includes some or all of the following that IBM obtained under the
 under the MIT License:
 
 
-balanced-match | Copyright 2013 Julian Gruber <julian@juliangruber.com>
-brace-expansion | Copyright 2013 Julian Gruber <julian@juliangruber.com>
+abbrev | Copyright Isaac Z, Copyright Isaac Z
+accepts | Copyright 2015 Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright 2014 Jonathan Ong <me@jongleberry.com>
+agent-base | Copyright 2013 Nathan Rajlich <nathan@tootallnate.net>
+ajv | Copyright 2015-2021 Evgeny Poberezkin
+ajv-draft-04 | Copyright 2021 Evgeny Poberezkin
+ajv-formats | Copyright 2020 Evgeny Poberezkin
+ajv-i18n | Copyright 2015 Evgeny Poberezkin
+ansi-regex | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+ansi-styles | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+ansi-styles | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+array-timsort | Copyright 2015 Marco Ziccardi
+async | Copyright 2010-2018 Caolan McMahon
+balanced-match | Copyright Isaac Z. Schlueter "i@izs.me" mailto:i@izs.me, Copyright Julian Gruber "julian@juliangruber.com" mailto:julian@juliangruber.com
+body-parser | Copyright 2014 Jonathan Ong <me@jongleberry.com>, Copyright 2014-2015 Douglas Christopher Wilson <doug@somethingdoug.com>
+brace-expansion | Copyright Julian Gruber <julian@juliangruber.com>, Copyright Isaac Z. Schlueter <i@izs.me>
+bytes | Copyright 2015 Jed Watson <jed.watson@me.com>, Copyright 2014 TJ Holowaychuk <tj@vision-media.ca>
+call-bind-apply-helpers | Copyright 2024 Jordan Harband
+call-bound | Copyright 2024 Jordan Harband
+chalk | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+cli-table3 | Copyright 2014 James Talmage <james.talmage@jrtechnical.com>, Copyright 2010 LearnBoost <dev@learnboost.com>
+color | Copyright 2012 Heather Arthur
+color-convert | Copyright 2011-2016 Heather Arthur and Josh Junon, Copyright 2011-2016 Heather Arthur <fayearthur@gmail.com>
+color-convert | Copyright 2011-2016 Heather Arthur, Copyright 2016-2021 Josh Junon, Copyright 2016-2021 Josh Junon <josh@junon.me>
+color-name | Copyright 2015 Dmitry Ivanov
+color-name | Copyright 2015 Dmitry Ivanov
+color-string | Copyright 2011 Heather Arthur <fayearthur@gmail.com>
+colors | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com), Copyright Marak Squires
+colors | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com), Copyright Marak Squires, Copyright DABH (https://github.com/DABH)
+colors | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com), Copyright Marak Squires, Copyright DABH (https://github.com/DABH)
+colors | Copyright Marak Squires, Copyright Sindre Sorhus <sindresorhus@gmail.com> sindresorhus.com, Copyright DABH https://github.com/DABH
+colorspace | Copyright 2015 Arnout Kazemier, Martijn Swaagman, the Contributors
+comment-json | Copyright 2013 kaelzhang <>, contributors
+content-disposition | Copyright 2014-2017 Douglas Christopher Wilson
+content-type | Copyright 2015 Douglas Christopher Wilson
+content-type | Copyright 2015 Douglas Christopher Wilson
+cookie | Copyright 2015 Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright 2012-2014 Roman Shtylman <shtylman@gmail.com>
+cookie-signature | Copyright 2012-2024 LearnBoost <tj@learnboost.com> and other contributors
+core-util-is | Copyright Node.js contributors
+cors | Copyright 2013 Troy Goode <troygoode@gmail.com>
+cross-spawn | Copyright 2018 Made With MOXY Lda <hello@moxy.studio>
+dataobject-parser | Copyright 2014 Gigzolo Inc, Copyright 2024 Canvas Digital LLC
 date-format | Copyright 2013 Gareth Jones
-debug | Copyright (c) 2014-2017 TJ Holowaychuk <tj@vision-media.ca>, Copyright (c) 2018-2021 Josh Junon
+dayjs | Copyright 2018 iamkun
+debug | Copyright 2014-2017 TJ Holowaychuk <tj@vision-media.ca>,Copyright 2018-2021 Josh Junon
+depd | Copyright 2014-2018 Douglas Christopher Wilson
+diagnostics | Copyright 2015 Arnout Kazemier; Martijn Swaagman; the Contributors
+diff-sequences | Copyright Meta Platforms, Inc. and affiliates
+diff2html | Copyright 2014 Rodrigo Fernandes, Copyright 2014-2016 Rodrigo Fernandes https://rtfpessoa.github.io/
+dom-serializer | Copyright 2022 The Cheerio contributors
+dunder-proto | Copyright 2024 ECMAScript Shims
+ee-first | Copyright 2014 Jonathan Ong me@jongleberry.com
+emoji-regex | Copyright Mathias Bynens <https://mathiasbynens.be/>
+enabled | Copyright 2015 Arnout Kazemier, Martijn Swaagman, the Contributors
+encodeurl | Copyright 2016 Douglas Christopher Wilson
+es-define-property | Copyright 2024 Jordan Harband
+es-errors | Copyright 2024 Jordan Harband
+es-object-atoms | Copyright 2024 Jordan Harband
+escalade | Copyright Luke Edwards, Copyright Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+escape-html | Copyright 2012-2013 TJ Holowaychuk, Copyright 2015 Andreas Lubbe, Copyright 2015 Tiancheng "Timothy" Gu,
+escape-string-regexp | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+etag | Copyright 2014-2016 Douglas Christopher Wilson, Copyright 2014-2016 Douglas Christopher Wilson
+eventsource | Copyright EventSource GitHub organisation
+eventsource-parser | Copyright 2026 Espen Hovlandsdal <espen@hovlandsdal.com>
+express | Copyright 2014-2015 Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright 2009-2014 TJ Holowaychuk <tj@vision-media.ca>, Copyright 2013-2014 Roman Shtylman <shtylman
+express-rate-limit | Copyright Nathan Friedly, Copyright 2023 Nathan Friedly; Vedant K
+fast-deep-equal | Copyright 2017 Evgeny Poberezkin, Copyright 2017 Evgeny Poberezkin
+fastest-levenshtein | Copyright 2020 Kasper Unn Weihe
+fdir | Copyright 2023 Abdullah Atta
+fecha | Copyright 2015 Taylor Hakes, Copyright 2014 rd,, Copyright parse('November 4, 2005', 'longDate'); // new Date(2005, 10, 4), Copyright 1971-2030 td>
+finalhandler | Copyright 2014-2022 Douglas Christopher Wilson <doug@somethingdoug.com>
+find-up | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+fn.name | Copyright 2015 Arnout Kazemier, Martijn Swaagman, the Contributors, Copyright 2015 Arnout Kazemier, Martijn Swaagman, the Contributors
+forwarded | Copyright 2014-2017 Douglas Christopher Wilson
+fresh | Copyright 2012 TJ Holowaychuk <tj@vision-media.ca>, Copyright 2016-2017 Douglas Christopher Wilson <doug@somethingdoug.com>
+fs-extra | Copyright 2011-2024 JP Richardson, Copyright 2011 JP Richardson, Copyright 2011-2024 JP Richardson, Copyright 2011 JP Richardson
 fs-extra | Copyright 2011-2017 JP Richardson
-jsonc-parser | Copyright (c) Microsoft
-jsonfile | Copyright 2012-2016 JP Richardson
+function-bind | Copyright 2013 Raynos
+get-intrinsic | Copyright 2020 Jordan Harband
+get-proto | Copyright 2025 Jordan Harband
+gopd | Copyright 2022 Jordan Harband
+has-flag | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+has-own-prop | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+has-symbols | Copyright 2016 Jordan Harband
+hasown | Copyright Jordan Harband and contributors
+hono | Copyright 2021 present; Yusuke Wada and Hono contributors
+htmlparser2 | Copyright 2010-2011 Chris Winberry <chris@winberry.net>
+http-errors | Copyright 2014 Jonathan Ong me@jongleberry.com, Copyright 2016 Douglas Christopher Wilson doug@somethingdoug.com
+http-proxy-agent | Copyright 2013 Nathan Rajlich <nathan@tootallnate.net>
+http-status-codes- | Copyright unknown
+https-proxy-agent | Copyright 2013 Nathan Rajlich <nathan@tootallnate.net>
+iconv-lite | Copyright 2011 Alexander Shtuchkin
+ip-address | Copyright 2011 Beau Gunderson
+ipaddr.js | Copyright 2011-2017 whitequark <whitequark@whitequark.org>
+is-fullwidth-code-point | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+is-plain-object | Copyright 2014-2017 Jon Schlinkert
+is-promise | Copyright 2014 Forbes Lindesay, Copyright 2014 Forbes Lindesay
+is-stream | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com), Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+jest-diff | Copyright Meta Platforms, Inc. and affiliates
+jest-get-type | Copyright Meta Platforms, Inc. and affiliates
+jose | Copyright 2018 Filip Skokan
+js-yaml | Copyright 2011-2015 Vitaly Puzrin
+json-schema-traverse | Copyright 2017 Evgeny Poberezkin
+jsonc-parser | Copyright 2018 Microsoft
+jsonfile | Copyright 2012-2015 JP Richardson <jprichardson@gmail.com>
+jsonfile | Copyright 2012-2015 JP Richardson <jprichardson@gmail.com>
+jsonschema | Copyright 2012-2019 Tom de Grunt <tom@degrunt.nl>, Copyright 2012-2015 Tom de Grunt <tom@degrunt.nl>
+kuler | Copyright 2014 Arnout Kazemier
+l10n- | Copyright unknown
+launder | Copyright 2016-2017 2018, 2019 Apostrophe Technologies, Copyright 2021 Apostrophe Technologies, Inc
+linkify-it | Copyright 2015 Vitaly Puzrin
+locate-path | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+lodash | Copyright OpenJS Foundation and other contributors <https://openjsf.org/>
+lodash-deep | Copyright 2014-2016 Mark Lagendijk
+logform | Copyright 2017 Charlie Robbins & the Contributors
+markdown-it | Copyright 2014 Vitaly Puzrin; Alex Kocharin
+math-intrinsics | Copyright 2024 ECMAScript Shims
+mdurl | Copyright 2015 Vitaly Puzrin; Alex Kocharin
+media-typer | Copyright 2014-2017 Douglas Christopher Wilson
+merge-descriptors | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com), Copyright Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright Jonathan Ong <me@jongleberry.com>
+mime-db | Copyright 2015-2022 Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright 2014 Jonathan Ong <me@jongleberry.com>
+mime-types | Copyright 2015 Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright 2014 Jonathan Ong <me@jongleberry.com>
+minimist- | Copyright unknown
 ms | Copyright 2020 Vercel, Inc
-rfdc | Copyright 2019 David Mark Clements <david.mark.clements@gmail.com>
+mustache | Copyright 2010-2015 The mustache.js community, Copyright 2009 Chris Wanstrath (Ruby), Copyright 2010-2014 Jan Lehnardt, Copyright 2010-2014 Jan Lehnardt, Copyright 2009 Chris Wanstrath (Ruby), Copyright 2010-2015 The mustache.js community
+nanoid | Copyright 2017 Andrey Sitnik <andrey@sitnik.ru>
+negotiator | Copyright 2014-2015 Douglas Christopher Wilson, Copyright 2012-2014 Federico Romero, Copyright 2012-2014 Isaac Z. Schlueter
+node-server | Copyright 2022 present; Yusuke Wada and Hono contributors
+nopt | Copyright 2009-2010 2011 Isaac Z, Copyright 2009-2011 Isaac Z. Schlueter
+object-assign | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+object-inspect | Copyright 2013 James Halliday
+on-finished | Copyright 2014 Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright 2013 Jonathan Ong <me@jongleberry.com>
+one-time | Copyright 2015 Unshift.io, Arnout Kazemier, the Contributors
+opener | Copyright 2004 Sam Hocevar <sam@hocevar.net>, Copyright 2012-2020 Domenic Denicola <d@domenic.me>
+p-limit | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+p-locate | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+parse-srcset | Copyright 2014 Alex Bell, Copyright 2014 Alex Bell
+parseurl | Copyright 2014 Jonathan Ong <me@jongleberry.com>, Copyright 2014-2017 Douglas Christopher Wilson <doug@somethingdoug.com>
+path-exists | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+path-key | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+path-to-regexp | Copyright 2014 Blake Embrey hello@blakeembrey.com
+picomatch | Copyright 2017 Jon Schlinkert" https://github.com/jonschlinkert
+pkce-challenge | Copyright 2019 c
+postcss | Copyright 2013 Andrey Sitnik <andrey@sitnik.es>
+prettier | Copyright James Long and contributors
+pretty-format | Copyright Meta Platforms, Inc. and affiliates
+prettyjson | Copyright 2011 Rafael de Oleza <rafeca@gmail.com>
+progress | Copyright 2017 TJ Holowaychuk <tj@vision-media.ca>
+proxy-addr | Copyright 2014-2016 Douglas Christopher Wilson
+punycode.js | Copyright Mathias Bynens <https://mathiasbynens.be/>
+range-parser | Copyright 2015-2016 Douglas Christopher Wilson <doug@somethingdoug.com, Copyright 2012-2014 TJ Holowaychuk <tj@vision-media.ca>
+raw-body | Copyright 2014-2022 Douglas Christopher Wilson <doug@somethingdoug.com>, Copyright 2013-2014 Jonathan Ong <me@jongleberry.com>
+react-is | Copyright Facebook, Inc. and its affiliates
+readable-stream | Copyright Node.js contributors
+repeat-string | Copyright 2014-2016 Jon Schlinkert, Copyright 2014-2015 Jon Schlinkert, Copyright 2016 [Jon Schlinkert](http://github.com/jonschlinkert)
+request-light | Copyright Microsoft
+require-directory | Copyright 2011 Troy Goode <troygoode@gmail.com>
+require-from-string | Copyright Vsevolod Strukchinsky <floatdrop@gmail.com> (github.com/floatdrop)
+rfdc | Copyright 2019 David Mark Clements <david.mark.clements@gmail.com>"
+router | Copyright 2013 Roman Shtylman, Copyright 2014-2022 Douglas Christopher Wilson
+safe-buffer | Copyright Feross Aboukhadijeh (http://feross.org)
+safe-stable-stringify | Copyright Ruben Bridgewater
+safer-buffer | Copyright 2018 Nikita Skovoroda <chalkerx@gmail.com>
+sanitize-html | Copyright 2013-2015 P'unk Avenue LLC
+schemas | Copyright Meta Platforms, Inc. and affiliates
+sdk | Copyright 2024 Anthropic; PBC
+semver | Copyright Microsoft Corporation
+send | Copyright 2012 TJ Holowaychuk, Copyright 2014-2022 Douglas Christopher Wilson
+serve-static | Copyright 2011 LearnBoost, Copyright 2010 Sencha Inc, Copyright 2014-2016 Douglas Christopher Wilson, Copyright 2011 TJ Holowaychuk
+shebang-command | Copyright Kevin Mårtensson <kevinmartensson@gmail.com> (github.com/kevva)
+shebang-regex | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+side-channel | Copyright 2019 Jordan Harband
+side-channel-list | Copyright 2024 Jordan Harband
+side-channel-map | Copyright 2024 Jordan Harband
+side-channel-weakmap | Copyright 2019 Jordan Harband
+stack-trace | Copyright 2011 Felix Geisendörfer (felix@debuggable.com)
+statuses | Copyright 2014 Jonathan Ong <me@jongleberry.com>, Copyright 2016 Douglas Christopher Wilson <doug@somethingdoug.com>
 streamroller | Copyright 2013 Gareth Jones
+string_decoder | Copyright Node.js contributors, Copyright Node.js contributors
+string-width | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+strip-ansi | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+supports-color | Copyright Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+text-hex | Copyright 2014-2015 Arnout Kazemier <opensource@3rd-Eden.com>
+tinyglobby | Copyright 2024 Madeline Gurriarán
+toidentifier | Copyright 2016 Douglas Christopher Wilson <doug@somethingdoug.com>
+triple-beam | Copyright Microsoft Corporation
+triple-beam | Copyright 2017 winstonjs
+type-is | Copyright 2014 Jonathan Ong <me@jongleberry.com>, Copyright 2014-2015 Douglas Christopher Wilson <doug@somethingdoug.com>
+typebox | Copyright 2017-2023 Haydn Paterson
+uc.micro | Copyright Mathias Bynens <https://mathiasbynens.be/>
 universalify | Copyright 2017 Ryan Zimmerman <opensrc@ryanzim.com>
+universalify | Copyright 2017 Ryan Zimmerman <opensrc@ryanzim.com>
+unpipe | Copyright 2015 Douglas Christopher Wilson <doug@somethingdoug.com>
+util-deprecate | Copyright 2014 Nathan Rajlich <nathan@tootallnate.net>
+vary | Copyright 2014-2017 Douglas Christopher Wilson
 vscode-extension-telemetry | Copyright Microsoft Corporation
 vscode-jsonrpc | Copyright Microsoft Corporation
 vscode-languageclient | Copyright Microsoft Corporation
+vscode-languageserver | Copyright Microsoft Corporation
 vscode-languageserver-protocol | Copyright Microsoft Corporation
+vscode-languageserver-textdocument | Copyright Microsoft Corporation
 vscode-languageserver-types | Copyright Microsoft Corporation
+vscode-uri | Copyright Microsoft
+winston | Copyright 2010 Charlie Robbins
+winston-transport | Copyright 2015 Charlie Robbins & the contributors
+wrap-ansi | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+yaml-language-server | Copyright 2017 Red Hat Inc. and others
+yargs | Copyright Microsoft Corporation
+yargs | Copyright 2010-2014 Contributors
+yargs-parser | Copyright Microsoft Corporation
+yocto-queue | Copyright Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+zod | Copyright 2025 Colin McDonnell
 
 
 Permission is hereby granted, free of charge, to 
@@ -506,6 +699,168 @@ END OF MIT CODE NOTICES AND INFORMATION
 
 --------------------------------------------------------------------------------
 
+PYTHON-2.0 CODE NOTICES AND INFORMATION
+
+The Program includes some or all of the following that IBM obtained under the 
+the Python Software Foundation License:
+
+argparse
+
+PYTHON SOFTWARE FOUNDATION LICENSE VERSION 2
+
+1. This LICENSE AGREEMENT is between the Python Software Foundation
+("PSF"), and the Individual or Organization ("Licensee") accessing
+and otherwise using this software ("Python") in source or binary form
+and its associated documentation.
+2. Subject to the terms and conditions of this License Agreement,
+PSF hereby grants Licensee a nonexclusive, royalty-free, world-wide
+license to reproduce, analyze, test, perform and/or display publicly,
+prepare derivative works, distribute, and otherwise use Python alone
+or in any derivative version, provided, however, that PSF's License
+Agreement and PSF's notice of copyright, i.e., "Copyright (c) 2001,
+2002, 2003, 2004, 2005, 2006 Python Software Foundation; All Rights
+Reserved" are retained in Python alone or in any derivative version
+prepared by Licensee.
+3. In the event Licensee prepares a derivative work that is based on
+or incorporates Python or any part thereof, and wants to make the
+derivative work available to others as provided herein, then Licensee
+hereby agrees to include in any such work a brief summary of the changes
+made to Python.
+4. PSF is making Python available to Licensee on an "AS IS" basis. PSF
+MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED. BY WAY OF
+EXAMPLE, BUT NOT LIMITATION, PSF MAKES NO AND DISCLAIMS ANY REPRESENTATION
+OR WARRANTY OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR
+THAT THE USE OF PYTHON WILL NOT INFRINGE ANY THIRD PARTY RIGHTS.
+5. PSF SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF PYTHON FOR
+ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR LOSS AS A RESULT OF
+MODIFYING, DISTRIBUTING, OR OTHERWISE USING PYTHON, OR ANY DERIVATIVE
+THEREOF, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.
+6. This License Agreement will automatically terminate upon a material
+breach of its terms and conditions.
+7. Nothing in this License Agreement shall be deemed to create any
+relationship of agency, partnership, or joint venture between PSF and
+Licensee. This License Agreement does not grant permission to use PSF
+trademarks or trade name in a trademark sense to endorse or promote
+products or services of Licensee, or any third party.
+8. By copying, installing or otherwise using Python, Licensee agrees to
+be bound by the terms and conditions of this License Agreement.
+
+BEOPEN.COM LICENSE AGREEMENT FOR PYTHON 2.0
+
+BEOPEN PYTHON OPEN SOURCE LICENSE AGREEMENT VERSION 1
+
+1. This LICENSE AGREEMENT is between BeOpen.com ("BeOpen"), having an
+office at 160 Saratoga Avenue, Santa Clara, CA 95051, and the Individual
+or Organization ("Licensee") accessing and otherwise using this software in
+source or binary form and its associated documentation ("the Software").
+2. Subject to the terms and conditions of this BeOpen Python License
+Agreement, BeOpen hereby grants Licensee a non-exclusive, royalty-free,
+world-wide license to reproduce, analyze, test, perform and/or display
+publicly, prepare derivative works, distribute, and otherwise use the
+Software alone or in any derivative version, provided, however, that the
+BeOpen Python License is retained in the Software, alone or in any
+derivative version prepared by Licensee.
+3. BeOpen is making the Software available to Licensee on an "AS IS" basis.
+BEOPEN MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED. BY WAY OF
+EXAMPLE, BUT NOT LIMITATION, BEOPEN MAKES NO AND DISCLAIMS ANY REPRESENTATION
+OR WARRANTY OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT
+THE USE OF THE SOFTWARE WILL NOT INFRINGE ANY THIRD PARTY RIGHTS.
+4. BEOPEN SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF THE SOFTWARE
+FOR ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR LOSS AS A RESULT OF
+USING, MODIFYING OR DISTRIBUTING THE SOFTWARE, OR ANY DERIVATIVE THEREOF,
+EVEN IF ADVISED OF THE POSSIBILITY THEREOF.
+5. This License Agreement will automatically terminate upon a material breach
+of its terms and conditions.
+6. This License Agreement shall be governed by and interpreted in all respects
+by the law of the State of California, excluding conflict of law provisions.
+Nothing in this License Agreement shall be deemed to create any relationship
+of agency, partnership, or joint venture between BeOpen and Licensee. This
+License Agreement does not grant permission to use BeOpen trademarks or trade
+names in a trademark sense to endorse or promote products or services of
+Licensee, or any third party. As an exception, the "BeOpen Python" logos
+available at http://www.pythonlabs.com/logos.html may be used according to the
+permissions granted on that web page.
+7. By copying, installing or otherwise using the software, Licensee agrees to
+be bound by the terms and conditions of this License Agreement.
+CNRI OPEN SOURCE LICENSE AGREEMENT (for Python 1.6b1)
+
+IMPORTANT: PLEASE READ THE FOLLOWING AGREEMENT CAREFULLY.
+
+BY CLICKING ON "ACCEPT" WHERE INDICATED BELOW, OR BY COPYING, INSTALLING OR
+OTHERWISE USING PYTHON 1.6, beta 1 SOFTWARE, YOU ARE DEEMED TO HAVE AGREED TO
+THE TERMS AND CONDITIONS OF THIS LICENSE AGREEMENT.
+
+1. This LICENSE AGREEMENT is between the Corporation for National Research
+Initiatives, having an office at 1895 Preston White Drive, Reston, VA 20191
+("CNRI"), and the Individual or Organization ("Licensee") accessing and
+otherwise using Python 1.6, beta 1 software in source or binary form and its
+associated documentation, as released at the www.python.org Internet site on
+August 4, 2000 ("Python 1.6b1").
+2. Subject to the terms and conditions of this License Agreement, CNRI hereby
+grants Licensee a non-exclusive, royalty-free, world-wide license to reproduce,
+analyze, test, perform and/or display publicly, prepare derivative works,
+distribute, and otherwise use Python 1.6b1 alone or in any derivative version,
+provided, however, that CNRIs License Agreement is retained in Python 1.6b1,
+alone or in any derivative version prepared by Licensee.
+Alternately, in lieu of CNRIs License Agreement, Licensee may substitute the
+following text (omitting the quotes): "Python 1.6, beta 1, is made available
+subject to the terms and conditions in CNRIs License Agreement. This Agreement
+may be located on the Internet using the following unique, persistent identifier
+(known as a handle): 1895.22/1011. This Agreement may also be obtained from a
+proxy server on the Internet using the URL:http://hdl.handle.net/1895.22/1011".
+
+3. In the event Licensee prepares a derivative work that is based on or
+incorporates Python 1.6b1 or any part thereof, and wants to make the derivative
+work available to the public as provided herein, then Licensee hereby agrees to
+indicate in any such work the nature of the modifications made to Python 1.6b1.
+4. CNRI is making Python 1.6b1 available to Licensee on an "AS IS" basis. CNRI
+MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED. BY WAY OF EXAMPLE,
+BUT NOT LIMITATION, CNRI MAKES NO AND DISCLAIMS ANY REPRESENTATION OR WARRANTY
+OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF
+PYTHON 1.6b1 WILL NOT INFRINGE ANY THIRD PARTY RIGHTS.
+5. CNRI SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF THE SOFTWARE FOR
+ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR LOSS AS A RESULT OF USING,
+MODIFYING OR DISTRIBUTING PYTHON 1.6b1, OR ANY DERIVATIVE THEREOF, EVEN IF
+ADVISED OF THE POSSIBILITY THEREOF.
+6. This License Agreement will automatically terminate upon a material breach
+of its terms and conditions.
+7. This License Agreement shall be governed by and interpreted in all respects
+by the law of the State of Virginia, excluding conflict of law provisions.
+Nothing in this License Agreement shall be deemed to create any relationship of
+agency, partnership, or joint venture between CNRI and Licensee. This License
+Agreement does not grant permission to use CNRI trademarks or trade name in a
+trademark sense to endorse or promote products or services of Licensee, or any
+third party.
+8. By clicking on the "ACCEPT" button where indicated, or by copying, installing
+or otherwise using Python 1.6b1, Licensee agrees to be bound by the terms and
+conditions of this License Agreement.
+ACCEPT
+
+CWI LICENSE AGREEMENT FOR PYTHON 0.9.0 THROUGH 1.2
+
+Copyright (c) 1991 - 1995, Stichting Mathematisch Centrum Amsterdam, The
+Netherlands. All rights reserved.
+
+Permission to use, copy, modify, and distribute this software and its
+documentation for any purpose and without fee is hereby granted, provided that
+the above copyright notice appear in all copies and that both that copyright
+notice and this permission notice appear in supporting documentation, and that
+the name of Stichting Mathematisch Centrum or CWI not be used in advertising
+or publicity pertaining to distribution of the software without specific,
+written prior permission.
+
+STICHTING MATHEMATISCH CENTRUM DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS
+SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS, IN
+NO EVENT SHALL STICHTING MATHEMATISCH CENTRUM BE LIABLE FOR ANY SPECIAL,
+INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE
+OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
+
+
+END OF PYTHON-2.0 CODE NOTICES AND INFORMATION
+
+--------------------------------------------------------------------------------
 
 END OF NOTICES AND INFORMATION
 
@@ -513,6 +868,6 @@ END OF NOTICES AND INFORMATION
 
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP

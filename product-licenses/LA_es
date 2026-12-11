@@ -3,7 +3,7 @@ INFORMACIÓN SOBRE LICENCIA
 Los Programas que se enumeran a continuación se licencian bajo los siguientes términos y condiciones de Licencia, además de los términos de licencia del Programa acordados previamente entre el Cliente e IBM. Si el Cliente no ha aceptado con anterioridad los términos de la licencia aplicables al Programa, se aplicará Acuerdo Internacional de Licencia para Programas sin Garantía (i125-5589-06).
 
 Nombre de Programa (Número de Programa):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Los términos estándar siguientes se aplican al uso por parte del Licenciatario del Programa.
 
@@ -19,9 +19,9 @@ Código de terceros modificable
 Si en el archivo AVISOS IBM identifica código de terceros como "Código de Terceros Modificable", IBM autoriza al Titular de la Licencia 1) modificar el Código de Terceros Modificable y a 2) realizar ingeniería inversa de los módulos del Programa que interactúan directamente con el Código de Terceros Modificable proporcionado que es solo para fines de depuración de las modificaciones del Titular de la Licencia de dicho código de terceros. Las obligaciones de servicio y soporte de IBM, si existen, se aplican solo al Programa no modificado.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Acuerdo Internacional de Licencia para Programas sin Garantía
 
@@ -510,4 +510,3 @@ En República Checa: el Licenciatario acepta expresamente las condiciones de est
 En Rumanía: el Licenciatario acepta expresamente las siguientes cláusulas estándar que pueden considerarse "cláusulas inusuales" de acuerdo con las disposiciones del artículo 1203 del Código Civil rumano: cláusulas 2, 4, 5, 8j. El Licenciatario acepta por el presente documento que fue lo suficientemente informado de todas las disposiciones de este Acuerdo, incluidas las cláusulas mencionadas anteriormente, que analizó y comprendió correctamente dichas disposiciones y que tuvo la oportunidad de negociar las condiciones de cada cláusula.
 
 i125-5589-06 (10-2021)
-

@@ -3,7 +3,7 @@ PODATKI O LICENCIRANJU
 Spodaj navedeni programi so licencirani na podlagi naslednjih določb in pogojev licenčne informacije, ki veljajo poleg pogojev licence za program, s katerimi naročnik in IBM predhodno soglašata. Če naročnik predhodno ne soglaša s pogoji, ki veljajo za program, velja Mednarodna licenčna pogodba za programe brez garancije (i125-5589-06).
 
 Ime programa (Številka programa):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Za uporabo programa s strani imetnika licence veljajo naslednji standardni pogoji.
 
@@ -19,9 +19,9 @@ Spremenljiva koda drugega ponudnika
 Če v datoteki OBVESTILA IBM identificira kodo drugega ponudnika kot »spremenljivo kodo drugega ponudnika«, IBM pooblasti imetnika licence, da 1) spremeni spremenljivo kodo drugega ponudnika in 2) izvede obratni inženiring programskih modulov, ki se neposredno povezujejo s spremenljivo kodo drugega ponudnika, pod pogojem, da je samo za namen odpravljanja napak pri spremembah imetnika licence takšne kode drugega ponudnika. IBM-ove obveznosti glede storitve in podpore, če obstajajo, veljajo samo za nespremenjen program.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Mednarodna licenčna pogodba za programe brez garancije
 
@@ -510,4 +510,3 @@ Na Češkem: Imetnik licence izrecno sprejema določbe te pogodbe, ki vključuje
 V Romuniji: Imetnik licence izrecno sprejema naslednje standardne točke, ki se lahko v skladu z določbami člena 1203 romunskega civilnega zakonika: točke 2, 4, 5, 8j štejejo za "neobičajne točke". Imetnik licence potrjuje, da je bil zadostno obveščen o vseh določbah te pogodbe, vključno z zgoraj omenjenimi točkami, da je te določbe ustrezno analiziral in razumel ter da se je imel možnost pogajati o pogojih vsake točke.
 
 i125-5589-06 (10-2021)
-

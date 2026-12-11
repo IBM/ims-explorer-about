@@ -3,7 +3,7 @@ LICENCIJOS INFORMACIJA
 Toliau nurodytos Programos licencijuojamos pagal šias Licencijos informacijos sąlygas, kurios papildo Programos licencijos sąlygas, dėl kurių susitarė Klientas ir IBM. Jei Klientas anksčiau nėra sutikęs su Programai taikomomis licencijos sąlygomis, taikoma Programų, kurioms neteikiama garantija, tarptautinė licencinė sutartis (i125-5589-06).
 
 Programos pavadinimas (Programos numeris):
-IBM IMS Explorer for VS Code 1.2 (Tool)
+IBM IMS Explorer for VS Code 1.3 (Tool)
 
 Šios standartinės sąlygos taikomos Licenciato Programos naudojimui.
 
@@ -19,9 +19,9 @@ Keičiamas trečiosios šalies kodas
 Jei PRANEŠIMŲ faile IBM trečiosios šalies kodą atpažįsta kaip modifikuojamą trečiosios šalies kodą, IBM leidžia Licenciatui 1) modifikuoti modifikuojamą trečiosios šalies kodą ir 2) nukopijuoti Programos modulius, kurie tiesiogiai siejasi su modifikuojamu trečiosios šalies kodu, su sąlyga, kad tai daroma tik Licenciato atliktų tokio trečiosios šalies kodo modifikacijų klaidų šalinimo tikslais. IBM aptarnavimo ir palaikymo įsipareigojimai, jei tokių yra, taikomi tik nemodifikuotai Programai.
 
 
-L/N: L-DZEF-U52LX6
-D/N: L-DZEF-U52LX6
-P/N: L-DZEF-U52LX6
+L/N: L-GLJR-CNMQRP
+D/N: L-GLJR-CNMQRP
+P/N: L-GLJR-CNMQRP
 
 Programų, kurioms neteikiama garantija, tarptautinė licencinė sutartis
 
@@ -510,4 +510,3 @@ Vengrijoje: Sudaręs šią Sutartį, Licenciatas patvirtina, kad jam pakankamai 
 Rumunija: Licenciatas aiškiai sutinka su toliau nurodytomis standartinėmis sąlygomis, kurios gali būti laikomos „neįprastomis sąlygomis“ pagal Rumunijos civilinio kodekso 1203 straipsnio nuostatas: sąlygos 2, 4, 5, 8j. Licenciatas šiuo pripažįsta, kad jam tinkamai pranešta apie visas šios Sutarties nuostatas, įskaitant anksčiau minėtas sąlygas, jis tinkamai išanalizavo ir suprato šias nuostatas ir turėjo galimybę derėtis dėl kiekvienos iš šių sąlygų.
 
 i125-5589-06 (10-2021)
-
